@@ -1,0 +1,767 @@
+* {
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 70%;
+    margin: auto;
+}
+
+header .content{
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between;
+    text-align: center;
+    font-size: 20px;
+}
+header .content ul {
+    display: flex;
+    list-style: none;
+}
+header .content ul a {
+    text-decoration: none;
+    list-style-type: none;
+    color: rgba(0, 0, 0, 0.505);
+    margin-left: 20px;
+   transition: 0.8s;
+
+
+}
+@media(max-width:1200px){
+    header .content  {
+   
+        width: 100%;
+        text-align: center;
+        display: flex;
+        flex-direction: column-reverse;
+        flex-wrap: wrap;
+        align-content: center;
+      
+    }
+}
+@media (max-width:1200px) {
+    header .content .moo{
+        margin-bottom: 50px;
+    }
+}
+
+@media (max-width:767px){
+    header .content ul li  {
+        margin-bottom: 15px;
+        padding-top: 10px;
+        text-align: center;
+        justify-content: center;
+        display: flex
+;
+       
+     }
+     header .content ul{
+        display: flex;
+    list-style: none;
+    flex-direction: column-reverse;
+}
+ }
+
+
+    
+        
+    
+header .content ul li a:hover{
+    color:#4760ed;
+   
+}
+header .content ul .border a{
+    border: 1px solid black;
+    font-weight: 300;
+    padding: 8px 20px;
+    border-radius: 8px;
+}
+header .content ul .border a:hover{
+    background-color: #4760ed;
+    color:white;
+   
+}
+header .content .moo {
+    font-size: 35px;
+    color: #000000a3;
+    font-weight: 500;
+}
+
+header .content .moo i{
+    margin-right: 5px;
+}
+header .content .moo .s0{
+    color: orangered;
+    text-transform: uppercase;
+}
+header .content .moo .s1{
+    color: aqua;
+    text-transform: uppercase;
+}
+ main{
+    
+    width: 100%;
+    /* margin: auto; */ 
+}
+main .content {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row-reverse;
+    align-items: center;
+    
+}
+ @media (max-width:767px){ 
+    main .content{
+       display: flex;
+       flex-wrap: wrap;
+       flex-direction: column-reverse;
+    } 
+    
+ } 
+main .content h1 {
+   text-align: end;
+   margin-right: 10%;
+   font-size: 50px;
+   font-weight: bold;
+}
+@media (max-width:767px){
+    main .content h1{
+        text-align: center;
+        font-size: 50px;
+        margin: auto;
+        margin-top: 21px;
+        margin-bottom: 30px;
+        text-transform: capitalize;
+    }
+}
+      
+        
+    
+
+
+main .content p{
+    text-align: end;
+    margin-right: 10%;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.507);
+}
+@media (max-width:767px){
+    main .content p {
+        text-align: center;
+        margin: auto;
+    }
+}
+main .content section {
+    position: relative;
+    width: 50%;
+}
+@media (max-width:767px){
+    main .content section{
+        width: 98%;
+    }
+}
+
+main .content button {
+    text-align: end;
+    margin-right: 10%;
+    font-size: 20px;
+    background-color: rgb(66, 182, 218);
+    position: absolute;
+    right: 0;
+    color: white;
+    padding: 10px 25px;   
+    text-decoration: none;
+    margin-top: 30px;
+    border-width: 0px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 15px 1px rgba(0, 204, 0, 0.5);
+    transition: 0.5s;
+    cursor: pointer;
+}
+@media (max-width:767px){
+    main .content button{
+        position: relative;
+        left: 50%;
+        right: 50%;
+        transform: translateX(-50%);
+    }
+    }
+
+main .content button:hover{
+    box-shadow: 0px 2px 15px 3px rgb(66, 182, 218);
+}
+main .content .image{
+    width: 50%;
+}
+@media (max-width:767px){
+    main .content .image{
+        width: 100%;
+    }
+}
+
+main .content .image img {
+    animation-name: animate;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    width: 100%;
+   
+
+}
+@keyframes animate{
+    25% {
+        transform: translatey(10px);
+
+    }
+    50%{
+        transform: translateY(0px);
+
+    }
+    75% {
+        transform: translateY(-10px);
+    } 
+
+}
+main .container {
+    display: flex;
+    width: 100%;
+    flex-wrap: nowrap;
+    flex-direction: row-reverse;
+    margin: auto;
+    justify-content: space-evenly;
+    margin-bottom: 50px;
+    width: 90%;
+}
+@media (max-width:767px){
+    main .container{
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: 50px;
+        width: 98%;
+    }
+}
+main .container .card {
+    background-color: rgb(245, 245, 245);
+    width: 44%;
+    padding: 20px 20px 40px;
+    margin-left: 50px;
+    margin-right: 20px;
+    transition: 1s;
+}
+@media (max-width:767px){
+    main .container .card {
+        margin: 10px 0px 0px 0px;
+        width: 100%;
+        
+    }
+}
+
+
+
+main .container .card .icon {
+    text-align: end;
+    color: rgb(66, 182, 218);
+    font-size: 30px;
+    margin: 5px 5px 10px 0;
+}
+main .container .card .icon2{
+    text-align: end;
+    color: rgb(66, 182, 218);
+    font-size: 30px;
+    margin: 5px 5px 10px 0;
+}
+main .container .card h3{
+    text-align: end;
+   
+}
+
+main .container .card p{
+    text-align: end;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    color: rgb(150, 150, 150);
+    line-height: 150%;
+}   
+
+@media (max-width:767px){
+    main .container .card p,main .container .card h3,main .container .card .icon2,main .container .card .icon{
+    text-align: center;
+    }
+}
+
+main .container .image {
+    width: 48%;
+    margin-left: 30px;
+}
+@media (max-width:767px){
+    main .container .image{
+        width: 100%;
+        margin: auto;
+    }
+}
+
+
+
+main .container .image img{
+    width: 100%;
+}
+
+main .container .text{
+    text-align: end;
+    width: 45%;
+    margin-left: 70px;
+}
+@media (max-width:767px){
+    main .container .text{
+    text-align: center;
+    width: 100%;
+    margin: auto;
+  
+    }
+}
+main .container .text p {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(100, 100, 100);
+    line-height: 150%;
+}
+main .container .text h2 {
+    font-size: 32px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(100, 100, 100);
+    margin-bottom: 10px
+}
+
+main .conta {
+    background-color:  rgb(245, 245, 245) ;
+    width: 90%;
+    margin: auto;
+    height: 120%;
+    
+}
+@media (max-width:767px){
+    main .conta{
+        width: 98%;
+    }
+}
+
+
+main .conta .start {
+    text-align: center;
+  padding-top: 60px;
+  color: rgb(100, 100, 100);
+   
+}
+main .conta .start h2{
+    margin-bottom: 20px;
+}
+main .conta .last{
+    text-align: center;
+   padding-top: 60px;
+   padding-bottom: 60px;
+   color: rgb(100, 100, 100);
+}
+main .conta .last h2{
+    margin-bottom: 20px;
+}
+main .conta .last p{
+    width: 80%;
+    margin: auto;
+}
+main .conta2{
+    margin-top: 50px;
+   
+    
+}
+
+main .conta .conta2 .cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-left: 30px;
+    margin-right: 30px;
+
+}
+main .conta .conta2 .cards .card {
+    width: 20%;
+   
+    background-color: white;
+    padding: 30px 4px;
+   margin: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    cursor: pointer;
+
+}
+@media (max-width:767px){
+    main .conta .conta2 .cards .card {
+        width: 100%;
+    }
+}
+main .conta .conta2 .cards .card i{
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: rgb(66, 182, 218);
+    display: flex;
+    justify-content: center;
+}
+main .conta .conta2 .cards .card p{
+    cursor: pointer;
+    width: auto;
+    font-size: 20px;
+    text-align: center;
+}
+main .conta .conta2 .cards .card:hover p{
+    color: rgb(66, 182, 218);
+    
+
+}
+main .add {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-evenly;
+    width: 90%;
+    margin: auto;
+    margin-top: 50px;
+}
+@media (max-width:767px){
+    main .add{
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+    } 
+}
+@media (max-width:1000px){
+    main .add{
+        display: flex;
+        flex-wrap: wrap;
+        width: 98%;
+    } 
+}
+
+main .add .address {
+    background-color: rgb(245, 245, 245);
+    border-top:4px solid rgb(66, 182, 218);
+    border-bottom:4px solid rgb(66, 182, 218);
+    width: 40%;
+   
+}
+@media (max-width:767px){
+
+    main .add .address{
+        width: 96%;
+        margin-bottom: 50px;
+    }
+}
+@media (max-width:1000px){
+    main .add .address{
+        width: 90%;
+        margin-bottom: 50px;
+    }
+}
+main .add .address .a{
+    display: flex;
+        justify-content: space-between;
+        margin-bottom: 40px;
+        margin-top: 20px;
+        margin-left: 10px;
+        margin-right: 10px;
+    
+}
+main .add .address .a .text {
+    text-align: end;
+}
+main .add .address .a i {
+    font-size: 25px;
+    margin-top: 15px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 50%;
+    color: rgb(66, 182, 218);
+}
+main .add .address .a:hover i {
+    background-color:rgb(66, 182, 218) ;
+    color: white;
+}
+main .add .address .loc iframe {
+    width:95% ;
+    height: 400px;
+    margin: auto;
+}
+
+main .add .user {
+    background-color:rgb(245, 245, 245) ;
+    display: flex;
+    width: 50%;
+    padding: 40px;
+    flex-wrap: wrap;
+    border-top: 4px solid rgb(66, 182, 218);
+    border-bottom: 4px solid rgb(66, 182, 218);
+}
+@media (max-width:1000px){
+    main .add .user{
+        width: 80%;
+    }
+}
+main .add .user .b{
+    display: flex;
+        flex-wrap: wrap;
+        justify-content: end; 
+        font-size: 16px;
+}
+main .add .user .s{
+    display: flex;
+        flex-wrap: wrap;
+        justify-content: end;
+        font-size: 16px;
+}
+main .add .user .d label{
+    display: flex;
+        flex-wrap: wrap;
+        margin: auto;
+        justify-content: end;
+        font-size: 16px;
+}
+
+footer {
+    width: 90%;
+    background-color:rgb(245, 245, 245) ;
+    margin: auto;
+    margin-top: 50px;
+    height: 200px;
+    padding: 50px 20px 20px;
+   
+}
+footer hr {
+    width: 90%;
+    margin: auto;
+    bottom: 10px;
+    margin-top: -50px;
+    border-top: 1px solid rgb(66, 182, 218);
+}
+footer .foot {
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(120, 120, 120);
+    margin: auto;
+}
+footer .foot .left {
+    width: 50%;
+    text-align: left;
+    font-size: 14px;
+  margin-top: 20px;
+}
+footer .foot .rigt {
+    width: 50%;
+    text-align: right;
+    font-size: 14px; 
+   margin-top: 20px;
+}
+
+footer .ico {
+    width: 100%;
+    margin-bottom: 100px;
+    text-align: center;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(75, 75, 75);
+    font-weight: bold;
+    cursor: pointer;
+   
+   
+}
+footer .ico i {
+  background-color: rgba(128, 128, 128, 0.11);
+
+}
+footer .ico i:hover {
+    background-color:rgb(66, 182, 218) ;
+    color: white;
+    transition: 0.7s;
+}
+
+
+body {
+  font-family: "Cairo", sans-serif;
+  line-height: 1.6;
+  background: #fff;
+  color: #222;
+}
+
+ /* general sections */
+main section {
+  padding: 40px 20px;
+}
+
+h1, h2, h3 {
+  margin-bottom: 15px;
+  color: #222;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+/* hero content */
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.content section {
+  flex: 1;
+}
+
+.content .image img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* cards */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.container .card {
+  background: #f7f7f7;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.container .icon,
+.container .icon2 {
+  font-size: 40px;
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+/* about section */
+.container .image img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+/* services */
+.conta .start {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.conta2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.conta2 .card {
+  background: #f7f7f7;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.conta2 .card i {
+  font-size: 32px;
+  color: #ff6b6b;
+  margin-bottom: 10px;
+}
+
+/* contact */
+.add {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.add .address .a {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+.add .address .loc iframe {
+  width: 100%;
+  min-height: 250px;
+  border-radius: 12px;
+}
+
+.add .user {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.add .user input,
+.add .user textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+}
+
+.add .user button {
+  background: #0077b6;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* footer */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+footer .ico i {
+  margin: 0 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* responsive breakpoints */
+@media (max-width: 992px) {
+  .content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .add {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  h1 { font-size: 24px; }
+  h2 { font-size: 20px; }
+  p { font-size: 14px; }
+
+  .conta2 {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+}
+
+
+
+
+
+  
